@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تماس | وبلاگ شخصی من</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="light-theme">
+    <header>
+        <div class="header-brand">
+           <a href="index.html" class="header-link">
+               <img src="IMG_2909.jpeg" alt="">
+           </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">خانه</a></li>
+                <li><a href="about.html">درباره</a></li>
+                <li><a href="tamas.html" class="active">تماس</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle" aria-label="تغییر حالت تیره/روشن">🌙</button>
+    </header>
+
+    <section class="hero hero-contact">
+        <h2>تماس با من</h2>
+        <p>سوال، پیشنهاد یا همکاری دارید؟ خوشحال می‌شوم از شما بشنوم</p>
+    </section>
+
+    <main class="contact-layout">
+        <section class="contact-info">
+            <div class="contact-card">
+                <span class="contact-icon">✉️</span>
+                <h3>ایمیل</h3>
+                <p>mohadesedarghadami79@gmail.com</p>
+                <a href="mailto:hello@myblog.com">ارسال ایمیل</a>
+            </div>
+            <div class="contact-card">
+                <span class="contact-icon">📍</span>
+                <h3>موقعیت</h3>
+                <p>مشهد و سبزوار</p>
+            </div>
+            <div class="contact-card">
+                <span class="contact-icon">🌐</span>
+                <h3>شبکه‌های اجتماعی</h3>
+                <div class="contact-social">
+                    <a href="#" target="_blank">اینستاگرام</a>
+                    <a href="https://t.me/mohii13792000" target="_blank">تلگرام</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-form-card">
+            <h3>فرم تماس</h3>
+            <p class="form-desc">پیام خود را بنویسید — معمولاً ظرف ۲۴ ساعت پاسخ می‌دهم.</p>
+            <form id="contact-form" novalidate>
+                <div class="form-group">
+                    <label for="name">نام</label>
+                    <input type="text" id="name" name="name" placeholder="نام شما" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">ایمیل</label>
+                    <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">موضوع</label>
+                    <input type="text" id="subject" name="subject" placeholder="موضوع پیام" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">پیام</label>
+                    <textarea id="message" name="message" rows="5" placeholder="پیام خود را اینجا بنویسید..."
+                        required></textarea>
+                </div>
+                <button type="submit" class="cta-button form-submit">ارسال پیام</button>
+                <p id="form-success" class="form-success" hidden>پیام شما با موفقیت ارسال شد! به زودی پاسخ می‌دهم.</p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p class="footer-brand">وبلاگ شخصی من</p>
+        <p>&copy; 2026 تمامی حقوق محفوظ است</p>
+        <div class="social-links">
+            <a href="#" target="_blank">اینستاگرام</a>
+            <a href="https://t.me/mohii13792000" target="_blank">تلگرام</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

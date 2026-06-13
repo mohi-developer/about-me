@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<article class="post">
+  <div class="post-meta">
+    {% if page.tags %}
+      {% for tag in page.tags %}
+        <span class="post-tag">{{ tag }}</span>
+      {% endfor %}
+    {% endif %}
+    <p class="date">{{ page.date | date: "%Y-%m-%d" }}</p>
+  </div>
+  <h2>{{ page.title }}</h2>
+  {{ content }}
+</article>

@@ -1,0 +1,45 @@
+# Jekyll configuration for blog portfolio
+title: وبلاگ شخصی من
+email: your-email@example.com
+description: >- # this means to ignore newlines until "baseurl:"
+  وبلاگ شخصی من - افکار، ایده‌ها و داستان‌ها
+baseurl: "" # the subpath of your site, e.g. /blog
+url: "" # the base hostname & protocol for your site, e.g. http://example.com
+twitter_username: jekyllrb
+github_username:  jekyll
+
+# Build settings
+theme: minima
+plugins:
+  - jekyll-feed
+
+# Exclude from processing.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+
+# Collections for portfolio projects
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+# Defaults
+defaults:
+  -
+    scope:
+      path: "" # empty string for all files
+      type: "posts"
+    values:
+      layout: "post"
+  -
+    scope:
+      path: "" # empty string for all files
+      type: "projects"
+    values:
+      layout: "project"

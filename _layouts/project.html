@@ -1,0 +1,26 @@
+---
+layout: default
+---
+<article class="project">
+  <div class="post-meta">
+    {% if page.tags %}
+      {% for tag in page.tags %}
+        <span class="post-tag">{{ tag }}</span>
+      {% endfor %}
+    {% endif %}
+    <p class="date">{{ page.date | date: "%Y-%m-%d" }}</p>
+  </div>
+  <h2>{{ page.title }}</h2>
+  {{ content }}
+
+  {% if page.demo_url or page.source_url %}
+    <div class="project-links">
+      {% if page.demo_url %}
+        <a href="{{ page.demo_url }}" target="_blank" class="project-link demo-link">نمایش*</a>
+      {% endif %}
+      {% if page.source_url %}
+        <a href="{{ page.source_url }}" target="_blank" class="project-link source-link">کد*</a>
+      {% endif %}
+    </div>
+  {% endif %}
+</article>
